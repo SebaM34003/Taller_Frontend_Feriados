@@ -11,9 +11,9 @@ La solución tiene dos proyectos separados:
 
 ## 2. Integrante
 
-| Nombre completo | Rol USM | Correo |
+| Nombre completo   | Correo |
 |---|---|---|
-| Sebastian Miranda | 19941187-k | sebastian.mirandat@sansano.usm.cl |
+| Sebastian Miranda | sebastian.mirandat@sansano.usm.cl |
 
 ## 3. Requisitos
 
