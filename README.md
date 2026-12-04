@@ -9,7 +9,7 @@ La solución tiene dos proyectos separados:
 - `bff-service`: backend desarrollado con NestJS. Consulta la API externa, transforma los datos y entrega una respuesta adaptada.
 - `frontend-client`: frontend desarrollado con React 19, Vite y Material UI. Consume solamente el BFF.
 
-## 2. Integrantes
+## 2. Integrante
 
 Completar antes de entregar:
 
