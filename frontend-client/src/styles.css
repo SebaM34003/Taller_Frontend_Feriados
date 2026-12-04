@@ -1,0 +1,41 @@
+body {
+  margin: 0;
+  background: #f5f7fa;
+  font-family: Roboto, Arial, sans-serif;
+}
+
+.page {
+  padding-top: 32px;
+  padding-bottom: 48px;
+}
+
+.info-card {
+  margin-top: 12px;
+}
+
+.member {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.title-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.loading {
+  margin-top: 24px;
+  padding: 32px;
+  text-align: center;
+}
